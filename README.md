@@ -186,6 +186,7 @@ See [attribution endpoint](https://www.neverhodl.com/api/public/attribution) for
 - **Developer Docs:** [neverhodl.com/developers](https://www.neverhodl.com/developers)
 - **Intelligence Hub:** [neverhodl.com/intelligence](https://www.neverhodl.com/intelligence)
 - **Telegram:** [@NeverHodlHQ](https://t.me/NeverHodlHQ)
+- **X:** [@NeverHodlHQ](https://x.com/NeverHodlHQ)
 
 ---
 
